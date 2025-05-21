@@ -1,3 +1,6 @@
-Welcome to the u3d-development wiki!
+## Welcome to the Upset 3D wiki!
 
-(Under construction)
+> [!WARNING]
+> Heavily under construction!
+
+* [Getting Started] (https://github.com/Binsk/u3d-development/wiki/Getting-Started)
