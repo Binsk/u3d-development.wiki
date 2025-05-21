@@ -3,4 +3,4 @@
 > [!WARNING]
 > Heavily under construction!
 
-* [Getting Started](https://github.com/Binsk/u3d-development/wiki/Getting-Started)
+* [Getting Started](https://github.com/Binsk/u3d-development/wiki/1.-Getting-Started)
